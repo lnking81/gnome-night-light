@@ -1,0 +1,11 @@
+{
+    "uuid": "nightlight-control@yourname",
+    "name": "Night Light Control",
+    "description": "Quick control for Night Light profiles (coding, relax, sleep)",
+    "version": 1,
+    "shell-version": [
+        "45",
+        "46"
+    ],
+    "settings-schema": "org.gnome.shell.extensions.nightlight-control"
+}

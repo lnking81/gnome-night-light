@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="nightlight-control">
+    <schema id="org.gnome.shell.extensions.nightlight-control" path="/org/gnome/shell/extensions/nightlight-control/">
+
+        <key name="coding-temperature" type="u">
+            <default>4000</default>
+            <summary>Coding temperature</summary>
+            <description>Color temperature in Kelvin for coding preset</description>
+        </key>
+
+        <key name="chill-temperature" type="u">
+            <default>3000</default>
+            <summary>Chill temperature</summary>
+            <description>Color temperature in Kelvin for chill/relax preset</description>
+        </key>
+
+        <key name="sleep-temperature" type="u">
+            <default>2200</default>
+            <summary>Sleep temperature</summary>
+            <description>Color temperature in Kelvin for sleep preset</description>
+        </key>
+
+    </schema>
+</schemalist>

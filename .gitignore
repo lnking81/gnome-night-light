@@ -1,0 +1,11 @@
+# Compiled schemas
+schemas/gschemas.compiled
+
+# Editor
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
