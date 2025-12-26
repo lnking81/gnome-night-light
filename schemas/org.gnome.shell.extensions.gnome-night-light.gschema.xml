@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<schemalist gettext-domain="nightlight-control">
-    <schema id="org.gnome.shell.extensions.nightlight-control" path="/org/gnome/shell/extensions/nightlight-control/">
+<schemalist gettext-domain="gnome-night-light">
+    <schema id="org.gnome.shell.extensions.gnome-night-light" path="/org/gnome/shell/extensions/gnome-night-light/">
 
         <key name="coding-temperature" type="u">
             <default>4000</default>

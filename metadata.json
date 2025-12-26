@@ -1,11 +1,12 @@
 {
-    "uuid": "nightlight-control@yourname",
-    "name": "Night Light Control",
-    "description": "Quick control for Night Light profiles (coding, relax, sleep)",
+    "uuid": "gnome-night-light@lnking81",
+    "name": "Night Light Presets",
+    "description": "Quick switching between Night Light temperature presets (Coding, Chill, Sleep)",
     "version": 1,
+    "url": "https://github.com/lnking81/gnome-night-light",
     "shell-version": [
         "45",
         "46"
     ],
-    "settings-schema": "org.gnome.shell.extensions.nightlight-control"
+    "settings-schema": "org.gnome.shell.extensions.gnome-night-light"
 }
